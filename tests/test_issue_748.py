@@ -17,6 +17,8 @@ import re
 import unittest
 from pathlib import Path
 
+import utils.transport
+import utils.session
 REPO_ROOT = Path(__file__).resolve().parent.parent
 WORKFLOW = REPO_ROOT / ".github" / "workflows" / "pr.yml"
 LIB_RS = REPO_ROOT / "contracts" / "src" / "lib.rs"
